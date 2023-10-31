@@ -8,7 +8,7 @@ $default_port = $this->getServerHTTPS() ? '443' : '80'; => $default_port = $this
 
 public function getBaseURL()
 
-$baseURL = str_replace("http","https",$baseURL); => $baseURL = str_replace("https","https",$baseURL);
+$baseURL = str_replace("http","https",$baseURL);
 
 public function getSelfURL(): string
 
