@@ -2,9 +2,9 @@ Liste des modifications pour que le plugin fonctionne avec le HTTPS:
 
 # simplesamlphp-2.0/src/SimpleSAML/Utils/HTTP.php : 158
 
-public function getServerPort(): string
+- public function getServerPort(): string
 
-$default_port = $this->getServerHTTPS() ? '443' : '80'; => $default_port = $this->getServerHTTPS() ? '80' : '80';
+  $default_port = $this->getServerHTTPS() ? '443' : '80'; => $default_port = $this->getServerHTTPS() ? '80' : '80';
 
 public function getBaseURL()
 
